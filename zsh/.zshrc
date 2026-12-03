@@ -54,7 +54,7 @@ alias ...="cd ../.."
 if [[ $HOST == "rpi" ]]; then
     [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
     source ~/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh
-elif [[ $HOST == "andreas-laptop" ]]; then
+elif [[ $HOST == "andreas-laptop" || $HOST == "deep-thought" ]]; then
     source /usr/share/fzf/key-bindings.zsh
     source /usr/share/fzf/completion.zsh
     . "/usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh"
