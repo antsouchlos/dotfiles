@@ -12,11 +12,11 @@ flash-lone-windows: 'always'
 # Windows that should remain these remain semi-transparent after flash
 rules:
   - app-id: kitty
-    flash-opacity: 0.82
+    flash-opacity: 0.8
     default-opacity: 0.9
   - app-id: org.pwmt.zathura
-    flash-opacity: 0.82
+    flash-opacity: 0.8
     default-opacity: 0.9
-  - app-id: brittle-v2
-    flash-opacity: 0.82
+  - app-id: brittle
+    flash-opacity: 0.8
     default-opacity: 0.9
